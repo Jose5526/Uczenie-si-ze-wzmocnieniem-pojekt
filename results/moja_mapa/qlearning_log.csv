@@ -1,0 +1,13 @@
+episode,mode,epsilon,return,steps,race_time_s,progress_m,progress_frac,finished,end,collisions,off_track_steps
+1,trening,1.0,-3.1,31,3.09,0.0,0.0,False,zablokowanie,0,0
+2,trening,0.985,-3.1,31,3.11,0.0,0.0,False,zablokowanie,0,0
+3,trening,0.97,56.9,345,34.51,97.4,0.343,False,zablokowanie,0,0
+4,trening,0.955,-0.36,104,11.07,10.0,0.035,False,zablokowanie,0,0
+5,ewaluacja,0.94,-3.1,31,3.73,0.0,0.0,False,zablokowanie,0,0
+6,trening,0.925,-3.1,31,3.13,0.0,0.0,False,zablokowanie,0,0
+7,trening,0.91,-0.98,50,5.01,4.0,0.014,False,zablokowanie,0,0
+8,trening,0.895,-3.1,31,3.76,0.0,0.0,False,zablokowanie,0,0
+9,trening,0.88,0.84,82,8.21,10.0,0.035,False,zablokowanie,0,0
+10,ewaluacja,0.865,-3.1,31,3.11,0.0,0.0,False,zablokowanie,0,0
+11,trening,0.85,-5.0,60,6.01,1.0,0.004,False,zablokowanie,0,0
+12,trening,0.835,-3.1,31,3.21,0.0,0.0,False,zablokowanie,0,0
